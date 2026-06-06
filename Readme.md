@@ -6,8 +6,8 @@ This repository contains the **official source code** for the paper:
 
 > **"Hybrid Adaptive Genetic Algorithm for Massive MIMO Beamforming: True Hybrid Precoding with MMSE Digital Stage"**  
 > *Syed Irfan Haider Kazmi*  
-> arXiv preprint, May 2026  
-> [arXiv:XXXX.XXXXX](https://arxiv.org/abs/XXXX.XXXXX) *(replace with real ID after submission)*
+> Zenedo, 06 Jun 2026  
+> [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20568773.svg)](https://doi.org/10.5281/zenodo.20568773)*
 
 ---
 
